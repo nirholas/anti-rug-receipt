@@ -1,17 +1,15 @@
 # anti-rug-receipt
 
-> Create a transparent token authority and allocation checklist for retail users.
+> Static browser tool that turns key=value token disclosures (mint and freeze authority, top-10 allocation, bundled launch) into a SHA-256 hashed JSON checklist with a byte meter against Solana's 4,096-byte v1 limit. Self-reported: it checks nothing on chain and computes no risk score.
 
 anti-rug-receipt is an open-source repository by nirholas, part of the three.ws ecosystem.
 
 ## Docs
 
 - [README](https://github.com/nirholas/anti-rug-receipt/blob/HEAD/README.md): install, usage and reference
-- [Why this exists](https://github.com/nirholas/anti-rug-receipt/blob/HEAD/README.md#why-this-exists)
-- [Working features](https://github.com/nirholas/anti-rug-receipt/blob/HEAD/README.md#working-features)
-- [Status](https://github.com/nirholas/anti-rug-receipt/blob/HEAD/README.md#status)
-- [Run](https://github.com/nirholas/anti-rug-receipt/blob/HEAD/README.md#run)
-- [Transaction v1 rules](https://github.com/nirholas/anti-rug-receipt/blob/HEAD/README.md#transaction-v1-rules)
+- [What it does](https://github.com/nirholas/anti-rug-receipt/blob/HEAD/README.md#what-it-does)
+- [Run locally](https://github.com/nirholas/anti-rug-receipt/blob/HEAD/README.md#run-locally)
+- [FAQ](https://github.com/nirholas/anti-rug-receipt/blob/HEAD/README.md#faq)
 - [License](https://github.com/nirholas/anti-rug-receipt/blob/HEAD/README.md#license)
 - [AGENTS.md](https://github.com/nirholas/anti-rug-receipt/blob/HEAD/AGENTS.md): guidance for coding agents
 - [Full text for LLMs](https://github.com/nirholas/anti-rug-receipt/blob/HEAD/llms-full.txt): the README inlined
@@ -21,6 +19,6 @@ anti-rug-receipt is an open-source repository by nirholas, part of the three.ws 
 - [Source](https://github.com/nirholas/anti-rug-receipt)
 - [Issues](https://github.com/nirholas/anti-rug-receipt/issues)
 - [Discussions](https://github.com/nirholas/anti-rug-receipt/discussions)
-- [Homepage](https://three.ws)
+- [Live tool](https://nirholas.github.io/anti-rug-receipt/)
 - [three.ws](https://three.ws): the platform this is part of
 - [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)

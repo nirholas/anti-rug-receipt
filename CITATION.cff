@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "anti-rug-receipt"
-abstract: "Create a transparent token authority and allocation checklist for retail users."
+abstract: "Static browser tool that turns key=value token disclosures (mint and freeze authority, top-10 allocation, bundled launch) into a SHA-256 hashed JSON checklist with a byte meter against Solana's 4,096-byte v1 limit. Self-reported: it checks nothing on chain and computes no risk score."
 repository-code: "https://github.com/nirholas/anti-rug-receipt"
-url: "https://three.ws"
+url: "https://nirholas.github.io/anti-rug-receipt/"
 authors:
   - name: three.ws
     website: "https://three.ws"

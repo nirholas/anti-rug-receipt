@@ -1,6 +1,28 @@
 {
   "name": "anti-rug-receipt",
   "version": "0.1.0",
+  "description": "Static browser tool that turns key=value token disclosures (mint and freeze authority, top-10 allocation, bundled launch) into a SHA-256 hashed JSON checklist with a byte meter against Solana's 4,096-byte v1 limit. Self-reported: it checks nothing on chain and computes no risk score.",
+  "keywords": [
+    "solana",
+    "checklist",
+    "token-disclosure",
+    "rug-pull",
+    "sha256",
+    "transaction-v1",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/anti-rug-receipt/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/anti-rug-receipt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/anti-rug-receipt/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

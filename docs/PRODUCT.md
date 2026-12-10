@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Create a transparent token authority and allocation checklist for retail users.
+Turn `key=value` token disclosures (mint authority, freeze authority, top-10 allocation, bundled launch) into a hashed JSON checklist and show how it sizes against the 4,096-byte Solana transaction v1 limit. Values are self-reported and nothing is verified.
 
 ## User flow
 
